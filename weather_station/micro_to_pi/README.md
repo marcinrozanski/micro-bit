@@ -120,7 +120,9 @@ To pin a port, add it to `ExecStart` in the service, for example `bridge.py /dev
 Open `http://<pi-address>:3000`. The default login is `admin` / `admin`, and Grafana
 asks you to change it. The **InfluxDB-microbit** data source and the
 **micro:bit weather station** dashboard are already set up. The dashboard shows
-current values and graphs for temperature (°C), humidity (%RH) and pressure (hPa).
+current values and graphs for temperature (°C), humidity (%H) and pressure (hPa).
+
+![micro:bit weather station dashboard in Grafana: current temperature, humidity and pressure, with 6-hour graphs for each](media/micro_bit_weather_station_grafana_screenshot.png)
 
 For your own panels, use InfluxQL against the database `microbit`:
 
