@@ -1,0 +1,28 @@
+# InfluxDB 1.8 + Grafana. Delete the grafana service if you already run Grafana
+# on the Pi (otherwise both will fight over port 3000).
+services:
+  influxdb:
+    image: influxdb:1.8
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8086:8086"   # local only: no auth is configured
+    environment:
+      - INFLUXDB_DB=microbit
+    volumes:
+      - influx-data:/var/lib/influxdb
+
+  grafana:
+    image: grafana/grafana:latest
+    restart: unless-stopped
+    depends_on:
+      - influxdb
+    ports:
+      - "3000:3000"
+    volumes:
+      - grafana-data:/var/lib/grafana
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro   # InfluxDB data source
+      - ./grafana/dashboards:/etc/grafana/dashboards:ro       # ready-made dashboard
+
+volumes:
+  influx-data:
+  grafana-data:

@@ -1,0 +1,11 @@
+apiVersion: 1
+datasources:
+  - name: InfluxDB-microbit
+    uid: influx-microbit
+    type: influxdb
+    access: proxy
+    url: http://influxdb:8086
+    jsonData:
+      dbName: microbit
+      httpMode: GET
+    isDefault: true
