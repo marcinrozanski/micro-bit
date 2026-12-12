@@ -1,0 +1,4 @@
+# Host-side tools only (run on your PC, not the micro:bit).
+# The `microbit` module is built into the micro:bit's MicroPython firmware
+# and is NOT installable from PyPI.
+microfs   # `ufs` command: copy files to/from the micro:bit over USB
