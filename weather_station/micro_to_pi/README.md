@@ -166,6 +166,9 @@ not stored. Each reading goes to the `bme280` measurement with the id as the
 
 ## Notes
 
+- The micro:bit isn't strictly needed: the BME280 can be wired straight to the Pi's
+  I²C pins (3.3 V → pin 1, GND → pin 6, SDA → pin 3, SCL → pin 5) and read there.
+  The micro:bit was used here for experimenting and for its LED matrix display.
 - InfluxDB is bound to `127.0.0.1` and has no authentication, so it is reachable
   only from the Pi itself.
 - An earlier Bluetooth/CircuitPython design was dropped. The micro:bit's USB goes
