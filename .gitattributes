@@ -1,0 +1,8 @@
+# Keep LF line endings in every checkout (Windows, macOS, Linux) so scripts
+# and Python files run unchanged on the Raspberry Pi and other Unix systems.
+* text=auto eol=lf
+
+# Binary files: never touch
+*.hex binary
+*.png binary
+*.jpg binary
