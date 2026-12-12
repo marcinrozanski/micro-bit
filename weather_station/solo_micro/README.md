@@ -140,3 +140,9 @@ standard library definitions, so they would break autocomplete in other Python p
 - VS Code reads `.vscode/settings.json` **only from the top-level folder you opened**.
   A `.vscode` folder inside a subfolder is ignored.
 - After saving, run **Ctrl+Shift+P → Python: Restart Language Server**, or reload the window.
+
+## Next steps
+
+- [`../micro_to_pi`](../micro_to_pi): send the same readings to a Raspberry Pi over
+  USB and graph them in Grafana.
+- [`../../hello`](../../hello): the simplest possible program, for checking a new board.
