@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+
+# Python tooling and test output
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# MicroPython build/output files
+*.hex
+*.uf2
+
+# Logs and local data
+*.log
+data/
+logs/
+
+# Editors and operating systems
+.vscode/*
+!.vscode/settings.json
+.idea/
+.DS_Store
+Thumbs.db
