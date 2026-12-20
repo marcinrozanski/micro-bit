@@ -31,8 +31,7 @@ data/
 logs/
 
 # Editors and operating systems
-.vscode/*
-!.vscode/settings.json
+.vscode/
 .idea/
 .DS_Store
 Thumbs.db
